@@ -1,12 +1,15 @@
-# Journal App (iOS)
+# Dream Journal App (iOS) 
 
-## Overview
+## About
+I wanted to adapt an already existing public repository and see if I can adapt it for a different context. I have chosen this Journal App made by Sushant Hande, forking it, and learning more about Swift code and changing small parts of the code. 
+
 This is a SwiftUI iOS app for journaling with authentication, a dashboard with tabs, listing journal entries, and adding new entries. Navigation is managed via `NavigationStack` with type-safe routing through an `AppScreen` enum. View models are injected into the environment to manage state and business logic.
+
 
 ## Features
 - Email/password login and signup flows (implied `LoginView`, `SignUpView`)
 - Dashboard with tabbed navigation (Home, Favorites)
-- View list of journal entries
+- View list of journal entries *with tags and date*.
 - Add new journal entries with title and content
 - Profile screen placeholder in navigation
 - Loading states and error alerts
