@@ -1,4 +1,4 @@
-##Additions 
+#Additions 
 
 What is different for a dream journal app?
 - There is a need for tagging dreams, so people can find repetitions and patterns in their dreams
